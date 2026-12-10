@@ -1,0 +1,36 @@
+{
+  "documents": 240,
+  "threshold": 0.75,
+  "all_pairs": 28680,
+  "reference_matches": 91,
+  "variants": [
+    {
+      "bands": 10,
+      "candidates": 219,
+      "matches": 89,
+      "missed": 2,
+      "recall": 0.978
+    },
+    {
+      "bands": 15,
+      "candidates": 385,
+      "matches": 91,
+      "missed": 0,
+      "recall": 1.0
+    },
+    {
+      "bands": 20,
+      "candidates": 500,
+      "matches": 91,
+      "missed": 0,
+      "recall": 1.0
+    },
+    {
+      "bands": 30,
+      "candidates": 588,
+      "matches": 91,
+      "missed": 0,
+      "recall": 1.0
+    }
+  ]
+}
